@@ -36,6 +36,14 @@ The initial BBCA analysis demonstrates that positive long-term growth does not a
 
 The notebook is intentionally exploratory: the results are not investment advice, and the strategy prototype should be extended with broader universe testing, benchmark comparisons, and stronger validation before being used for decision-making.
 
+## Interactive dashboard
+
+Explore the interactive Tableau dashboard for the IDX LQ45 risk and trend-following analysis:
+
+[![View on Tableau Public](https://img.shields.io/badge/View%20on-Tableau%20Public-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/rianto.agustinu/viz/IDXLQ45RiskTrend-FollowingBacktestAnalytics/Dashboard1?publish=yes)
+
+[Open the dashboard on Tableau Public](https://public.tableau.com/app/profile/rianto.agustinu/viz/IDXLQ45RiskTrend-FollowingBacktestAnalytics/Dashboard1?publish=yes)
+
 ## Technical stack
 
 | Area | Tools |
